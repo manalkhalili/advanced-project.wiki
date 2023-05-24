@@ -1,0 +1,2 @@
+The Advanced Software Project API is the backend API designed to support a job platform.
+the user can log in or sign up and also he can search for a specific job, and if he finds a job that suits him he can apply for it quickly, and he can see all the available jobs.
