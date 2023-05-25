@@ -67,6 +67,10 @@ http://localhost:5002/jobs/profile/2
 EXTERNAL:
 * this is the test for the external API's
 request:
+http://localhost:5002/LinkedInAPI/
+
+request2:
+http://localhost:5002/indeedAPI/
 
 
 
